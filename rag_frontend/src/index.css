@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Arial Black, Impact, system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #111111;
+  background: #fff7dc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: var(--bg-canvas);
+  color: var(--text-main);
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+li,
+span {
+  overflow-wrap: anywhere;
+}
+
+::selection {
+  background: #00d9ff;
+  color: #000000;
+}
+
+.theme-light {
+  --bg-canvas: #fff7dc;
+  --text-main: #111111;
+  --text-muted: #5a4d33;
+  --panel-ink: #111111;
+  --panel-ink-soft: rgba(17, 17, 17, 0.74);
+  --panel-primary: #ffe15a;
+  --panel-secondary: #62d2e6;
+  --panel-accent: #eb62ad;
+  --surface-primary: #fffdf4;
+  --surface-muted: #fff0ae;
+  --surface-elevated: #ffffff;
+  --chat-canvas: #ffd7ea;
+  --input-bg: #fffef9;
+  --grid-color: rgba(0, 0, 0, 0.72);
+  --bubble-user: #ffe15a;
+  --bubble-assistant: #fffef9;
+  --bubble-error: #ff9f9f;
+  --scroll-thumb: #000000;
+  --scroll-ring: #ffe15a;
+  --button-yellow: #ffe15a;
+  --button-cyan: #62d2e6;
+  --button-red: #ff7c7c;
+  --button-pink: #eb62ad;
+  --button-white: #fffdf4;
+  --button-black: #111111;
+  --button-black-ink: #fff7dc;
+  --loader-red: #ff7c7c;
+  --loader-cyan: #62d2e6;
+  --loader-yellow: #ffe15a;
+}
+
+.theme-dark {
+  --bg-canvas: #10131a;
+  --text-main: #f8efd9;
+  --text-muted: #d5caac;
+  --panel-ink: #f8efd9;
+  --panel-ink-soft: rgba(248, 239, 217, 0.78);
+  --panel-primary: #7a5d00;
+  --panel-secondary: #005f73;
+  --panel-accent: #7a1e58;
+  --surface-primary: #1a2030;
+  --surface-muted: #28324a;
+  --surface-elevated: #35415e;
+  --chat-canvas: #141b29;
+  --input-bg: #0d1320;
+  --grid-color: rgba(248, 239, 217, 0.16);
+  --bubble-user: #c78f00;
+  --bubble-assistant: #28324a;
+  --bubble-error: #8f2f42;
+  --scroll-thumb: #f8efd9;
+  --scroll-ring: #141b29;
+  --button-yellow: #c78f00;
+  --button-cyan: #00a7c4;
+  --button-red: #d65656;
+  --button-pink: #d14a97;
+  --button-white: #28324a;
+  --button-black: #f8efd9;
+  --button-black-ink: #10131a;
+  --loader-red: #d65656;
+  --loader-cyan: #00a7c4;
+  --loader-yellow: #c78f00;
+}
+
+.neo-grid {
+  background-color: var(--bg-canvas);
+  background-image:
+    linear-gradient(var(--grid-color) 2px, transparent 2px),
+    linear-gradient(90deg, var(--grid-color) 2px, transparent 2px);
+  background-size: 32px 32px;
+  background-position: -2px -2px;
+}
+
+.scrollbar-brutal::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scrollbar-brutal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-brutal::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border: 3px solid var(--scroll-ring);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+textarea {
+  min-height: 7.5rem;
+}
+
+.theme-shell {
+  color: var(--text-main);
+}
+
+@media (min-width: 640px) {
+  .scrollbar-brutal::-webkit-scrollbar {
+    width: 14px;
+  }
+}

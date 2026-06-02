@@ -5,7 +5,7 @@ services:
     container_name: pgvector-db
 
     environment:
-      POSTGRES_DB: rag_embeddings
+      POSTGRES_DB: rag_system
       POSTGRES_USER: user
       POSTGRES_PASSWORD: password
 
@@ -39,8 +39,16 @@ services:
       - ollama
 
     environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://pgvector:5432/rag_system
+      SPRING_DATASOURCE_USERNAME: user
+      SPRING_DATASOURCE_PASSWORD: password
+
+      SPRING_AI_OLLAMA_BASE_URL: http://ollama:11434
+
       OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
 
+      JWT_SECRET_KEY: JDjsj30i23nakn3(93201&223knnfsj09-kln23jn9)(
+      JWT_EXPIRATION_TIME: 86400000
 
 volumes:
   pgdata:

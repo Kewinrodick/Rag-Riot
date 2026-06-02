@@ -55,12 +55,6 @@ public class QueryService {
         List<Document> docs = vectorStore.similaritySearch(searchRequest);
 
 
-
-        docs.forEach(doc -> {
-            System.out.println("-------------");
-            System.out.println(doc.getText());
-        });
-
         // 5. Handle no results
         if (docs == null || docs.isEmpty()) {
             return new QueryResponse(
